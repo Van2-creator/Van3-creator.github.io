@@ -1,0 +1,32 @@
+body{
+	color:blue;
+	background-color:pink;
+}
+h1{
+background-color:purple;
+padding:25px;
+border:solid;
+border-radius:30px;
+color:white;
+text-align:center;
+}
+/*esto es un comentario en css*/
+p{
+	border: solid;
+	width: 200px;
+	height:150px;
+	border-radius:20px;
+	text-align:center;
+}
+#uno{
+	background-color: green;
+	float: left;
+}
+ #dos{ 
+    background-color: purple; 
+	float: right;
+}
+pre{
+	clear: both;
+}
+

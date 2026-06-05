@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+ <html>  
+       <head lang="es-MX">
+		     <title>Diego y Van</title>
+			 <link href="css\estilos.css" rel="stylesheet" 
+			 type="text/css">
+			 <!--La etiqueta link sirve para 
+			 enlazar el archivo
+estilos.css-->
+	</head>
+	 <body>
+	 <h1>Rusia y sus características.</h1>
+	   <hr/>
+	    <p id= "uno" >El clima es predominante <b> continental </b>, con inviernos largos y muy fríos, aunque varia desde zonas de 
+		tundra hasta áreas subtropicales en la costa del Mar Negro. <br/>
+		 <img src="img\Rusia.jpg" 
+	   alt="Rusia" width="50" height="33">
+	          </p>
+			  <p id= "dos"> Rusia es el pais mas grande del mundo, con una superficie de más de 17 millones de kilómetros cuadrados
+			  se extiende a lo largo de Europa y el Norte de Asia.
+			  <pre>
+	     <b> Por lo mismo </b> los creyentes celebran cada <ins>19 de Enero</ins>
+	     el Kreshcheinye sumergiendose tres veces en las aguas heladas de rios y lagos.
+		
+		</pre>
+	
+	 </body>
+</html>
